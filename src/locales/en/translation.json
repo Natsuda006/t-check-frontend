@@ -1,0 +1,456 @@
+{
+    "nav": {
+        "home": "Home",
+        "howToUse": "How to Use",
+        "aboutUs": "About Us",
+        "login": "Sign In",
+        "register": "Sign Up",
+        "logout": "Log Out",
+        "logoutSuccess": "Logged out successfully."
+    },
+    "common": {
+        "loading": "Loading...",
+        "save": "Save",
+        "cancel": "Cancel",
+        "apply": "Apply",
+        "success": "Success",
+        "import": "Import",
+        "ignore": "Ignore"
+    },
+    "editor": {
+        "untitledDoc": "Untitled Document",
+        "tokenUsedInfo": " (Used {{count}} tokens)",
+        "docLibrary": "Document Library",
+        "import": "Import",
+        "export": "Export",
+        "check": "Check",
+        "aiAnalyzing": "AI is analyzing...",
+        "pleaseWait": "Please wait",
+        "page": "Page",
+        "startWriting": "Start writing your document here...",
+        "newPagePlaceholder": "New page...",
+        "removePage": "Remove this page",
+        "systemName": "T-Check Document System",
+        "pageOf": "Page {{current}} of {{total}}",
+        "addNewPage": "Add New Page",
+        "quota": "Your Quota",
+        "recommendations": "Recommendations",
+        "history": "History",
+        "excellent": "Excellent",
+        "needsImprovement": "Needs Improvement",
+        "urgentFix": "Urgent Fix",
+        "qualityScore": "Quality Score",
+        "chars": "Characters",
+        "points": "points",
+        "noErrors": "No errors found right now. Try typing to check.",
+        "noHistory": "No correction history in this session.",
+        "latest": "Latest",
+        "analysis": "Analysis",
+        "docStatus": "Doc Status",
+        "autoCorrectOn": "Auto-correct: On",
+        "autoCorrectOff": "Auto-correct: Off",
+        "autoCorrect": "Auto-correct",
+        "tone": "Adjust Tone",
+        "modals": {
+            "export": {
+                "title": "Export Document",
+                "txt": {
+                    "title": "Download .txt",
+                    "desc": "Save as plain text file"
+                }
+            },
+            "tone": {
+                "title": "Adjust Tone",
+                "strict": {
+                    "title": "Strict (Formal)",
+                    "desc": "For reports or business"
+                },
+                "casual": {
+                    "title": "Casual",
+                    "desc": "For general articles or social media"
+                },
+                "cancel": "Cancel",
+                "apply": "Apply Tone"
+            }
+        },
+        "toasts": {
+            "loadDocFailed": "Failed to load document. Returning to start page.",
+            "guestOnePageLimit": "Sorry, guests are limited to 1 page. Please log in to add more pages.",
+            "pageAdded": "New page added successfully.",
+            "pageRemoved": "Page removed successfully.",
+            "emptyTextCheck": "Please enter text before checking.",
+            "insufficientQuotaCheck": "Insufficient token quota for grammar check.",
+            "autoCorrectSuccess": "✅ Auto-corrected {{count}} issues successfully.",
+            "issuesFound": "Found {{count}} suggested corrections.{{tokenInfo}}",
+            "noIssuesFound": "Analysis complete. No errors found, great job!{{tokenInfo}}",
+            "aiError": "AI is unresponsive or an error occurred.",
+            "emptyTextTone": "Please enter text before adjusting tone.",
+            "insufficientQuotaTone": "Insufficient token quota for tone adjustment.",
+            "toneIssuesFound": "Found {{count}} areas to improve based on selected tone.",
+            "tonePerfect": "The content already perfectly matches the selected tone.",
+            "guestSaveError": "Guests cannot save documents. Please log in.",
+            "emptyTitleSave": "Please enter a document title before saving.",
+            "emptyContentSave": "Cannot save a document with no content.",
+            "saveSuccess": "Document saved successfully.",
+            "createSuccess": "New document created successfully.",
+            "saveFailed": "Failed to save document.",
+            "loadFailed": "Failed to load data.",
+            "autoCorrectMemberOnly": "Auto-correct feature is available for members only.",
+            "locationError": "Cannot locate the text position on the page.",
+            "replaceSuccess": "Replaced \"{{span}}\" with \"{{replacement}}\" successfully.",
+            "originalChanged": "The original text has been modified.",
+            "noContentExport": "No content to export.",
+            "unsupportedFile": "Unsupported file format. Please use .txt, .docx, or .pdf.",
+            "importSuccess": "Document {{fileName}} imported successfully.",
+            "importError": "An error occurred while loading the file."
+        }
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "welcomeBack": "Welcome back, ",
+        "totalChecks": "Total Checks",
+        "times": "times",
+        "correctedErrors": "Corrected Errors",
+        "usedQuota": "Used Quota",
+        "accountType": "Account Type",
+        "tokenQuota": "Token Quota",
+        "quotaWarningDanger": "Your quota is almost empty! Please plan your usage or upgrade.",
+        "quotaWarning": "You have used more than 70% of your quota.",
+        "quotaByRole": "Quota by Role",
+        "you": "You",
+        "usageFrequency": "Usage Frequency",
+        "checksLast7Days": "Checks in the last 7 days",
+        "total7Days": "7 Days Total",
+        "avgPerDay": "Avg/Day",
+        "maxPerDay": "Max/Day",
+        "unlockPro": "Unlock limits with Pro",
+        "proDescription": "Get a quota of {{limit}} characters per request, plus tone adjustment features and premium support.",
+        "viewPlans": "View Plans"
+    },
+    "profile": {
+        "title": "My Profile",
+        "subtitle": "Manage your personal information and account settings",
+        "editProfile": "Edit Profile",
+        "email": "Email",
+        "noEmail": "No email found",
+        "accountStatus": "Account Status",
+        "lastUsage": "Last Usage",
+        "today": "Today",
+        "usageStats": "Usage Statistics",
+        "totalDocs": "Total Documents",
+        "files": "files",
+        "totalCorrections": "Total Corrections",
+        "proficiencyLevel": "Proficiency Level",
+        "startCreatingDocs": "Start creating your first document to see statistics here!",
+        "role": {
+            "guest": "Guest",
+            "userFree": "Free User",
+            "userPro": "Pro User",
+            "admin": "Administrator"
+        },
+        "proficiency": {
+            "expert": "Expert",
+            "intermediate": "Intermediate",
+            "beginner": "Beginner"
+        },
+        "update": {
+            "emptyUsername": "Please enter a username",
+            "sameUsername": "Username must be different from current one",
+            "minUsernameLength": "Username must be at least 3 characters long",
+            "success": "Username changed successfully",
+            "error": "An error occurred. Please try again.",
+            "title": "Edit Profile",
+            "subtitle": "Change the name displayed on the system",
+            "newUsernameLabel": "New Username",
+            "newUsernamePlaceholder": "Enter new username...",
+            "currentUsername": "Current Name:"
+        }
+    },
+    "components": {
+        "buttons": {
+            "googleLogin": "Login with Google"
+        },
+        "cards": {
+            "recommended": "RECOMMENDED",
+            "currency": "THB /",
+            "month": "Month",
+            "currentPlan": "Current Plan",
+            "subscribe": "Subscribe Now",
+            "membershipTypes": "Membership Types",
+            "tiers": {
+                "guest": "Guest",
+                "user": "Free User",
+                "premium": "Pro User"
+            },
+            "features": {
+                "spellCheck1k": "Spell check up to 1,000 tokens",
+                "spellCheck4k": "Spell check up to 4,000 tokens",
+                "spellCheck10k": "Spell check up to 10,000 tokens",
+                "viewErrors": "View errors and suggestions",
+                "autoCorrect": "Auto-correct mistakes",
+                "toneSelection": "Select casual or formal tone"
+            },
+            "featureCards": {
+                "spellCheck": "Spell Checking",
+                "spellCheckDesc": "Accurately detects spelling mistakes in Thai text\nand highlights positions to fix",
+                "viewErrors": "View Errors & Suggestions",
+                "viewErrorsDesc": "Displays misspelled words with correct suggestions\nready to be selected",
+                "autoCorrect": "Auto Correction",
+                "autoCorrectDesc": "Automatically fixes spelling and sentences\nsaving time on manual edits",
+                "toneSelection": "Tone Selection",
+                "toneSelectionDesc": "Adjust language tone between friendly casual\nor polite formal styles"
+            }
+        },
+        "footer": {
+            "copyright": "Copyright © {{year}} - All rights reserved by T-Check"
+        },
+        "document": {
+            "justNow": "Just now",
+            "secondsAgo": "{{count}} seconds ago",
+            "minutesAgo": "{{count}} minutes ago",
+            "hoursAgo": "{{count}} hours ago",
+            "daysAgo": "{{count}} days ago",
+            "weeksAgo": "{{count}} weeks ago",
+            "monthsAgo": "{{count}} months ago",
+            "deletedSuccess": "Document deleted successfully",
+            "deleteError": "Could not delete document",
+            "manageDocs": "Manage Documents",
+            "manageDocsDesc": "Create, open, or delete your documents",
+            "createNew": "Create New Document",
+            "searchPlaceholder": "Search documents...",
+            "noDocsMatch": "No documents matched \"{{search}}\"",
+            "noDocs": "No documents",
+            "lastEdited": "Last edited: ",
+            "unknownTime": "Unknown time",
+            "date": "Date: ",
+            "unknownDate": "Unknown date",
+            "confirmDelete": "Confirm delete \"{{title}}\"?",
+            "cannotRecover": "Cannot be recovered after deletion",
+            "cancel": "Cancel",
+            "deleting": "Deleting...",
+            "confirmDeleteBtn": "Confirm Delete"
+        },
+        "forms": {
+            "fillAllFields": "Please fill in all fields",
+            "usernameInvalid": "Username must contain only letters and numbers",
+            "emailInvalid": "Invalid email format",
+            "passwordInvalid": "Password must contain only letters and numbers",
+            "passwordMismatch": "Passwords do not match",
+            "registerSuccess": "Registration successful",
+            "registerFailed": "Registration failed",
+            "register": "Register",
+            "registerDesc": "Register to start using T-Check",
+            "username": "Username",
+            "email": "Email",
+            "password": "Password",
+            "confirmPassword": "Confirm Password",
+            "alreadyHaveAccount": "Already have an account?",
+            "login": "Login",
+            "welcome": "Welcome to T-Check",
+            "usernameOrEmail": "Username or Email",
+            "usernameOrEmailPlaceholder": "Username or email",
+            "forgotPassword": "Forgot password",
+            "noAccount": "Don't have an account?",
+            "enterEmail": "Please enter your email",
+            "emailPlaceholder": "Enter your email address",
+            "sendingLink": "Sending reset link...",
+            "linkSent": "Link Sent!",
+            "linkSentDesc": "We've sent a password reset link to",
+            "sendError": "Error sending email",
+            "forgotPasswordDesc": "Enter your registered email to receive a password reset link",
+            "backToLogin": "Back to Login",
+            "submit": "Submit",
+            "resetPassword": "Reset Password",
+            "resetPasswordDesc": "Please enter your new password",
+            "resetPasswordBtn": "Confirm New Password",
+            "newPassword": "New Password",
+            "passwordHint": "Password must be at least 6 characters",
+            "resetSuccess": "Password Reset Successful",
+            "resetSuccessDesc": "Your password has been changed. Please sign in with your new password.",
+            "resetFailed": "Failed to reset password",
+            "loginFailed": "Invalid username or password",
+            "loginSuccess": "Login successful",
+            "signInWithGoogle": "Sign in with Google",
+            "signUpWithGoogle": "Sign up with Google",
+            "orContinueWith": "or continue with"
+        },
+        "graph": {
+            "characters": "{{count}} characters",
+            "times": "{{count}} times",
+            "used": "Used",
+            "remaining": "Remaining",
+            "noData": "No data available"
+        }
+    },
+    "pages": {
+        "login": {
+            "welcomeBack": "Welcome back, Member"
+        },
+        "register": {
+            "welcome": "Welcome to T-CHECK"
+        },
+        "googleAuth": {
+            "loading": "Verifying your identity...",
+            "loadingDesc": "Please wait a moment",
+            "success": "Signed in successfully!",
+            "redirecting": "Taking you to the home page...",
+            "errorTitle": "Something went wrong",
+            "errorAccessDenied": "Sign-in was cancelled",
+            "errorGeneral": "An error occurred while signing in with Google",
+            "errorSession": "Could not retrieve your Google account info. Please try again.",
+            "backToLogin": "Back to Login",
+            "notReady": "This feature is under development"
+        },
+        "forgotPassword": {
+            "tagline": "Reset your password\nright here"
+        },
+        "resetPassword": {
+            "tagline": "Set a new password\nsafely and securely"
+        },
+        "home": {
+            "badge": "Next-Gen AI Grammar Engine",
+            "title": "Write with ",
+            "titleHighlight": "Confidence",
+            "description": "Elevate your writing with an intelligent AI assistant. Instantly and accurately check and correct Thai grammar naturally.",
+            "startBtn": "Get Started",
+            "learnMoreBtn": "Learn More"
+        },
+        "about": {
+            "title": "About ",
+            "titleHighlight": "T-Check",
+            "description": "T-Check was born from a commitment to develop the most accurate Thai grammar and spelling checker.\nUsing AI technology to analyze and correct mistakes naturally.\nHelping everyone, whether writers, students, or the general public\nto create content confidently and correctly.",
+            "registerFreeBtn": "Register for Free",
+            "tryGuestBtn": "Try as Guest",
+            "visionTitle": "Vision",
+            "visionDesc": "Elevate Thai language standards in the digital world, free from errors, allowing effective communication through an accessible and accurate AI tool.",
+            "missionTitle": "Mission",
+            "missionDesc": "Develop AI to understand the complexities of Thai language—grammar, tone, and context—to be the ultimate writing assistant for all Thais."
+        },
+        "learn": {
+            "badge": "How it works",
+            "title": "Easy to use in just ",
+            "titleHighlight": "4 steps",
+            "description": "Start using T-Check easily without any installation.\nImprove your writing quality instantly.",
+            "steps": {
+                "1": {
+                    "title": "Paste your text",
+                    "desc": "Copy and paste the Thai text you want to check into the editor."
+                },
+                "2": {
+                    "title": "Click 'Check Spelling'",
+                    "desc": "The AI will analyze the text, highlight misspelled words, and provide correct suggestions."
+                },
+                "3": {
+                    "title": "Adjust Tone (Optional)",
+                    "desc": "Premium members can automatically adjust the text tone to Formal or Casual with one click."
+                },
+                "4": {
+                    "title": "Save and Export",
+                    "desc": "Review the corrections, use immediately, or save to your history for later access (for members)."
+                }
+            },
+            "features": {
+                "title": "Additional options to make your work easier",
+                "docMgt": "Document Management:",
+                "docMgtDesc": " Create multiple documents and open them anytime (Members only)",
+                "history": "Correction History:",
+                "historyDesc": " Easily track and review words you've corrected based on suggestions",
+                "export": "Easy Export:",
+                "exportDesc": " Export your text as a .txt file to use elsewhere with 1 click",
+                "tryBtn": "Try the tool now"
+            }
+        },
+        "upgrade": {
+            "lifetime": "Lifetime",
+            "year": "Year",
+            "month": "Month",
+            "monthly": "Monthly",
+            "yearly": "Yearly (10 months)",
+            "saveMore": "Save more!",
+            "paymentComingSoon": "Payment system will be available soon!",
+            "copyright": "Copyright © 2026 - All rights reserved by T-Check"
+        },
+        "setting": {
+            "title": "Settings",
+            "description": "Manage your T-Check experience",
+            "toastTheme": "Successfully changed to {{theme}} mode",
+            "themeDark": "dark",
+            "themeLight": "light",
+            "sections": {
+                "account": {
+                    "title": "Your Account",
+                    "description": "Manage personal information and membership status",
+                    "username": "Username",
+                    "toastUsername": "Please go to your profile to edit your username",
+                    "accountType": "Account Type",
+                    "admin": "Administrator",
+                    "pro": "Premium Member",
+                    "free": "Member",
+                    "upgrade": "Upgrade Now"
+                },
+                "appearance": {
+                    "title": "Appearance",
+                    "description": "Customize the application look and feel",
+                    "darkMode": "Dark Mode",
+                    "darkModeDesc": "Change the application theme"
+                },
+                "security": {
+                    "title": "Security",
+                    "description": "Manage passwords and security information",
+                    "changePassword": "Change Password",
+                    "changePasswordDesc": "Update your password for security",
+                    "toastPassword": "Password change function coming soon",
+                    "deleteAccount": "Delete Account",
+                    "deleteAccountDesc": "This action cannot be undone",
+                    "toastDelete": "Please contact the administrator to delete your account"
+                }
+            },
+            "footer": "T-Check version 0.1.0-alpha\nProudly presented by the development team"
+        },
+        "errors": {
+            "403": {
+                "title": "403 - Access Denied",
+                "desc": "Sorry, you don't have permission to access this page or this content is reserved for members only."
+            },
+            "404": {
+                "title": "404 - Page Not Found",
+                "desc": "Sorry, we couldn't find the page you're looking for. It might have been deleted or the URL is incorrect."
+            },
+            "backHome": "Back to Home"
+        }
+    },
+    "globalToasts": {
+        "auth": {
+            "userNotFound": "User not found. Please check and try again.",
+            "incorrectPassword": "Incorrect password. Please try again.",
+            "alreadyExists": "This information (e.g., email or username) already exists in our system. Please try another.",
+            "invalidEmail": "Invalid email format. Please check again.",
+            "weakPassword": "Password is too weak or does not meet the requirements. Please choose a stronger one.",
+            "accountLocked": "Account temporarily locked due to too many failed login attempts.",
+            "sessionExpired": "Login session expired or invalid. Please log in again."
+        },
+        "file": {
+            "tooLarge": "File or data size exceeds the maximum allowed limit. Please reduce the size.",
+            "unsupported": "Unsupported file format. Please use a valid file.",
+            "payloadTooLarge": "Document content is too long. Please split it into smaller parts."
+        },
+        "validation": {
+            "required": "Please fill in all required fields correctly."
+        },
+        "subscription": {
+            "insufficientTokens": "Insufficient tokens. Please earn more or upgrade your package."
+        },
+        "network": {
+            "noConnection": "Cannot connect to the server. Please check your internet connection.",
+            "timeout": "Connection timed out. Please try again.",
+            "tooManyRequests": "You have made too many requests. Please wait a moment and try again."
+        },
+        "http": {
+            "401": "Session expired or unauthorized (401). Please log in again.",
+            "403": "You do not have permission to access this section (403).",
+            "404": "The requested item was not found (404).",
+            "500": "Internal server error (500). Please try again later.",
+            "fallback": "Something went wrong"
+        }
+    }
+}
